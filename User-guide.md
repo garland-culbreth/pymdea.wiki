@@ -1,7 +1,6 @@
 This page is a how-to guide for performing a DEA analysis.
 
 # High-level procedure
----
  
  1. Load your data into the `data` variable. For testing, the `sample_data` function can be used to generate a random walk.
  2. Choose the number of stripes to apply, and the interval (slice) over which to fit.  
@@ -9,7 +8,6 @@ This page is a how-to guide for performing a DEA analysis.
  4. Adjust `number_of_stripes` and slicing indexes, `fit_start` and `fit_stop`, and re-run, as necessary.  
 
 # What DEA produces
----
 
 A progress bar will display progress and time elapsed/remaining. On completion, two figures will be drawn with the results:
 
@@ -19,7 +17,6 @@ A progress bar will display progress and time elapsed/remaining. On completion, 
 Interpretation of results has its own page.
 
 # Methodological considerations
----
 
 ## Choosing number of stripes
 
