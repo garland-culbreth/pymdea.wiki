@@ -14,7 +14,7 @@ A progress bar will display progress and time elapsed/remaining. On completion, 
    - One will be of $S(l)$ vs. $ln(l)$, with the slope fit overlaid. This is the main result.
    - The other will be a display of the two possible values for $\mu$, drawn on a graph of the analytical behavior of $\delta$ vs. $\mu$. This is to help you determine which $\mu$ value is right.
 
-Interpretation of results has its own page.
+Interpretation of results has [its own page](https://github.com/garland-culbreth/Diffusion-Entropy-Analysis/wiki/Interpreting-Results).
 
 # Methodological considerations
 
