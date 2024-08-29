@@ -1,6 +1,5 @@
-Welcome to the Diffusion-Entropy-Analysis wiki!
+Welcome to the pymdea wiki!
 
-This wiki contains the following pages:
- - [User guide](https://github.com/garland-culbreth/Diffusion-Entropy-Analysis/wiki/User-guide)
- - [Interpreting results](https://github.com/garland-culbreth/Diffusion-Entropy-Analysis/wiki/Interpreting-Results)
- - [Bibliography](https://github.com/garland-culbreth/Diffusion-Entropy-Analysis/wiki/Bibliography)
+For information about how to use pymdea, please see the [getting started example](https://garland-culbreth.github.io/pymdea/user-guide/getting-started/)  in the documentation.
+
+For information about how to interpret the results of a diffusion entropy analysis, the method's concepts, and publications regarding the method, please see [user guide](https://garland-culbreth.github.io/pymdea/user-guide/interpreting/)  in the documentation.
